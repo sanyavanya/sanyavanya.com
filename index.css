@@ -3,11 +3,12 @@
 @import url("https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@100;200;300;400;500&display=swap");
 
 body {
-  --color-light: #ffffff;
-  --color-dark: #4A3F35;
-  --color-primary: #EEDFCC;
-  --color-secondary: #A29FA0;
-  --color-tertiary: #62778C;
+  --color-light: #f4f6f8; /* cool ivory paper */
+  --color-dark: #1f2a36; /* deep navy-charcoal */
+  --color-primary: #2c3e55; /* classic navy */
+  --color-secondary: #8c97a3; /* cool grey */
+  --color-tertiary: #5a6f86; /* desaturated steel blue */
+  --color-accent: #b89c6b; /* muted gold */
 
   margin: 0;
   padding: 0;
@@ -60,7 +61,7 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  color: var(--color-dark);
+  color: var(--color-light);
 }
 
 .first-name {
@@ -79,7 +80,7 @@ body {
 }
 
 .role {
-  font-size: 1rem;
+  font-size: 1.15rem;
   margin-top: -0.6rem;
   margin-left: -0.08rem;
   font-family: Raleway, Helvetica, Arial;
@@ -98,7 +99,7 @@ body {
   display: grid;
   grid-template-columns: 3fr 1fr;
   grid-gap: 2rem;
-  padding: 1rem 2.5rem 1.5rem;
+  padding: 1.5rem 2.5rem;
 }
 
 @media (max-width: 999px) {
@@ -155,8 +156,8 @@ h1 {
 
 h2 {
   font-size: 1.2rem;
-	padding-top: 0.5rem;
-	margin-block: 0;
+  padding-top: 0.5rem;
+  margin-block: 0;
   /* margin-bottom: -0.5rem; */
   font-family: Raleway, Helvetica, Arial;
   font-weight: 500;
@@ -166,36 +167,36 @@ h2 {
 h3 {
   font-size: 1rem;
   font-weight: 600;
-	margin-block: 0;
-	padding-top: 0.5rem;
+  margin-block: 0;
+  padding-top: 0.5rem;
   /* margin-bottom: -0.75rem; */
   font-family: Montserrat, Helvetica, Arial;
   margin-left: 0.3rem;
 }
 
 p {
-	margin-block: 0;
-	margin-inline: 0;
+  margin-block: 0;
+  margin-inline: 0;
   font-family: Montserrat, Helvetica, Arial;
 }
 
 .p-pad {
-	padding-block: 0.5rem;
+  padding-block: 0.5rem;
   padding-left: 1.4rem;
   text-align: justify;
 }
 
 .p-minipad {
-	padding-block: 0.15rem;
+  padding-block: 0.15rem;
   padding-left: 0.3rem;
   text-align: justify;
 }
 
 ul {
-	padding-block: 0.25rem;
+  padding-block: 0.25rem;
   font-family: Montserrat, Helvetica, Arial;
   padding-inline-start: 1.4rem;
-	margin-block: 0;
+  margin-block: 0;
 }
 
 .ul-mono {
